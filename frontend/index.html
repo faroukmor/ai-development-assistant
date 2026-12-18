@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Development Assistant</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <aside>
+        <div class="conversations-group">
+            <div class="conv-header">
+                <h3>Conversations</h3>
+                <button id="new-conv-button">New</button>
+            </div>
+
+            <div class="conversations-list" id="conversations-list">
+                <div class="empty-conversations">No conversations yet</div>
+            </div>
+        </div>
+    </aside>
+
+    <main>
+        <header>
+            <div class="header-left">
+                <h1>AI Assistant</h1>
+                <div id="server-status">
+                    <div id="status-label">Server status:</div>
+                    <div id="status-value">
+                        <span class="status-dot" id="status-dot"></span>
+                        <span id="status-text-value">Checking...</span>
+                    </div>
+                </div>
+            </div>
+            <div class="header-right">
+            </div>
+        </header>
+
+        <section id="chat-area">
+        </section>
+
+        <footer>
+            <button id="browse-button" title="Select project folder">Folder</button>
+            <input type="text" id="message-input" placeholder="Ask anything...">            
+            <button id="send-button">Send</button>
+        </footer>
+
+        <div id="project-status-bar" style="display: none;"></div>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
